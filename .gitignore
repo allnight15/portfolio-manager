@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+_pm_*.json
+_fix_*.json
+_fix_*.py
+*.tmp
+uv.lock
